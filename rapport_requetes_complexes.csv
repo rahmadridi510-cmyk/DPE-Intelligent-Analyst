@@ -1,0 +1,24 @@
+﻿question,resultat,valeurs_attendues,reponse_validee,plan_obtenu,plan_valide,requete_sql,reponse,erreur,duree
+Combien de logements de classe DPE C ont été construits avant 1948 ?,REUSSI,[110],True,['executer_requete_sql'],True,"SELECT COUNT(*) AS nombre_logements
+FROM logements
+WHERE etiquette_dpe = 'C' AND annee_construction < 1948",110 logements de classe DPE C ont été construits avant 1948.,,15.13
+Quelle est la consommation énergétique moyenne des logements de classe DPE C construits avant 1948 ?,REUSSI,[164.35],True,['executer_requete_sql'],True,"SELECT AVG(conso_5_usages_par_m2_ep) AS consommation_moyenne_par_m2
+FROM logements
+WHERE etiquette_dpe = 'C' AND annee_construction < 1948",La consommation énergétique moyenne des logements de classe DPE C construits avant 1948 est de 164.35 kWh/m²/an.,,14.32
+Combien de logements de classe DPE C ont une surface habitable supérieure à 100 m² ?,REUSSI,[158],True,['executer_requete_sql'],True,"SELECT COUNT(*) AS nombre_logements
+FROM logements
+WHERE etiquette_dpe = 'C' AND surface_habitable_logement > 100",Il y a 158 logements de classe DPE C avec une surface habitable supérieure à 100 m².,,10.71
+Compare la consommation énergétique moyenne des logements de classe D et de classe C.,REUSSI,"[207.63, 134.02]",True,['executer_requete_sql'],True,"SELECT etiquette_dpe, AVG(conso_5_usages_par_m2_ep) AS consommation_moyenne_par_m2
+FROM logements
+WHERE etiquette_dpe IN ('D', 'C')
+GROUP BY etiquette_dpe
+ORDER BY etiquette_dpe","La consommation énergétique moyenne des logements de classe C est de 134.02 kWh/m²/an, tandis que celle des logements de classe D est de 207.63 kWh/m²/an. 
+
+Conclusion : Les logements de classe D ont une consommation énergétique plus élevée que les logements de classe C, ce qui indique une moins bonne performance énergétique.",,21.28
+Combien de logements construits entre 1948 et 1974 ont une isolation insuffisante ?,REUSSI,[1759],True,['executer_requete_sql'],True,"SELECT COUNT(*) AS nombre_logements
+FROM logements
+WHERE annee_construction BETWEEN 1948 AND 1974
+  AND qualite_isolation_enveloppe = 'insuffisante'",Il y a 1759 logements construits entre 1948 et 1974 qui ont une isolation insuffisante.,,12.33
+Quelle est la surface habitable moyenne des logements de classe DPE C construits après 2000 ?,REUSSI,[55.75],True,['executer_requete_sql'],True,"SELECT AVG(surface_habitable_logement) AS surface_habitable_moyenne
+FROM logements
+WHERE etiquette_dpe = 'C' AND annee_construction > 2000",La surface habitable moyenne des logements de classe DPE C construits après 2000 est de 55.75 m².,,13.6

@@ -1,0 +1,20 @@
+/.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+.env
+.env.*
+!.env.example
+
+/data/*.csv
+!/data/dpe_villeurbanne.csv
+/data/*.parquet
+/data/*.duckdb
+/data/uploads/
+
+graphiques/
+
+# Anciennes versions et sauvegardes
+*_backup.py
+*_avant_correction.py

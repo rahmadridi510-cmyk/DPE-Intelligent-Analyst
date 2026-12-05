@@ -1,0 +1,92 @@
+﻿question,resultat,valeur_attendue,reponse_validee,plan_attendu,plan_obtenu,plan_valide,reponse,erreur,duree
+Combien de lignes contient le fichier ?,REUSSI,9998,True,diagnostic_dataset,['diagnostic_dataset'],True,"DIAGNOSTIC DU DATASET
+
+- Nombre de lignes : 9998
+- Nombre de colonnes : 20
+- Nombre de doublons : 0
+
+Valeurs manquantes :
+- annee_construction : 1684
+- code_departement_ban : 5
+
+Valeurs négatives :
+- Aucune",,2.42
+Quel est le nombre de colonnes du fichier ?,REUSSI,20,True,diagnostic_dataset,['diagnostic_dataset'],True,"DIAGNOSTIC DU DATASET
+
+- Nombre de lignes : 9998
+- Nombre de colonnes : 20
+- Nombre de doublons : 0
+
+Valeurs manquantes :
+- annee_construction : 1684
+- code_departement_ban : 5
+
+Valeurs négatives :
+- Aucune",,10.99
+Quel est le nombre de doublons présents ?,REUSSI,0,True,diagnostic_dataset,['diagnostic_dataset'],True,"DIAGNOSTIC DU DATASET
+
+- Nombre de lignes : 9998
+- Nombre de colonnes : 20
+- Nombre de doublons : 0
+
+Valeurs manquantes :
+- annee_construction : 1684
+- code_departement_ban : 5
+
+Valeurs négatives :
+- Aucune",,2.61
+Donne-moi la consommation énergétique moyenne du dataset.,REUSSI,187.55,True,obtenir_statistiques,['obtenir_statistiques'],True,"ANALYSE STATISTIQUE DU DATASET
+
+Nombre de surfaces renseignées : 9998
+Nombre de surfaces manquantes : 0
+Nombre de logements avec consommation renseignée : 9998
+
+Surface habitable :
+- Moyenne : 56.14 m²
+- Médiane : 53.80 m²
+
+Consommation énergétique :
+- Moyenne : 187.55 kWh/m²/an
+- Médiane : 173.80 kWh/m²/an
+
+Émissions de GES :
+- Moyenne : 2783.48
+
+Coût énergétique :
+- Moyenne : 2292.09 €/an",,7.08
+Donne-moi la surface moyenne des logements.,REUSSI,56.14,True,executer_requete_sql,['executer_requete_sql'],True,La surface moyenne des logements est de 56.14 m².,,14.74
+Quel est le nombre de logements ayant une classe DPE C ?,REUSSI,4777,True,executer_requete_sql,['executer_requete_sql'],True,Le nombre de logements ayant une classe DPE C est de 4777.,,8.68
+Combien de logements ont une surface de plus de 100 m² ?,REUSSI,370,True,executer_requete_sql,['executer_requete_sql'],True,"Selon les résultats fournis, il y a 370 logements ayant une surface de plus de 100 m².",,7.89
+Quel est le nombre de logements dont l'isolation est insuffisante ?,REUSSI,5812,True,executer_requete_sql,['executer_requete_sql'],True,Le nombre de logements dont l'isolation est insuffisante est de 5812 logements.,,9.53
+Quelle est la classe DPE qui revient le plus souvent ?,REUSSI,C,True,obtenir_repartition_dpe,['obtenir_repartition_dpe'],True,"Répartition des logements par classe DPE :
+
+- Classe A : 83 logements (0.8 %)
+- Classe B : 507 logements (5.1 %)
+- Classe C : 4777 logements (47.8 %)
+- Classe D : 2743 logements (27.4 %)
+- Classe E : 1310 logements (13.1 %)
+- Classe F : 383 logements (3.8 %)
+- Classe G : 195 logements (2.0 %)
+
+Total : 9998 logements
+Classe la plus représentée : C
+Classe la moins représentée : A",,6.91
+Quelles variables sont liées à la consommation énergétique ?,REUSSI,0.99,True,obtenir_correlations,['obtenir_correlations'],True,"ANALYSE DES CORRÉLATIONS
+
+- conso_5_usages_ep / cout_total_5_usages : +0.99 (forte positive)
+- conso_5_usages_ep / emission_ges_5_usages : +0.89 (forte positive)
+- emission_ges_5_usages / cout_total_5_usages : +0.87 (forte positive)
+- annee_construction / conso_5_usages_par_m2_ep : -0.56 (modérée négative)
+- surface_habitable_logement / conso_5_usages_par_m2_ep : -0.10 (faible négative)
+- surface_habitable_logement / emission_ges_5_usages : +0.10 (faible positive)
+- annee_construction / emission_ges_5_usages : -0.08 (faible négative)
+- surface_habitable_logement / conso_5_usages_ep : +0.07 (faible positive)
+- annee_construction / conso_5_usages_ep : -0.07 (faible négative)
+- annee_construction / cout_total_5_usages : -0.06 (faible négative)
+- surface_habitable_logement / cout_total_5_usages : +0.05 (faible positive)
+- conso_5_usages_par_m2_ep / emission_ges_5_usages : +0.05 (faible positive)
+- conso_5_usages_ep / conso_5_usages_par_m2_ep : +0.05 (faible positive)
+- conso_5_usages_par_m2_ep / cout_total_5_usages : +0.04 (faible positive)
+- annee_construction / surface_habitable_logement : +0.00 (faible nulle)
+
+Attention : une corrélation ne démontre pas une relation de causalité.",,7.27

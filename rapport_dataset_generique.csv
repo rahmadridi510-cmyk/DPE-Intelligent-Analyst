@@ -1,0 +1,92 @@
+﻿question,resultat,attendu,reponse_validee,outil_attendu,plan_obtenu,plan_valide,reponse,erreur,duree
+Combien de lignes contient ce dataset ?,REUSSI,6,True,diagnostic_dataset,['diagnostic_dataset'],True,"DIAGNOSTIC DU DATASET
+
+- Nombre de lignes : 6
+- Nombre de colonnes : 4
+- Nombre de doublons : 1
+
+Valeurs manquantes :
+- age : 1
+- salaire : 1
+
+Valeurs négatives :
+- Aucune",,1.98
+Combien de colonnes contient ce dataset ?,REUSSI,4,True,diagnostic_dataset,['diagnostic_dataset'],True,"DIAGNOSTIC DU DATASET
+
+- Nombre de lignes : 6
+- Nombre de colonnes : 4
+- Nombre de doublons : 1
+
+Valeurs manquantes :
+- age : 1
+- salaire : 1
+
+Valeurs négatives :
+- Aucune",,1.92
+Combien de doublons contient ce dataset ?,REUSSI,1,True,diagnostic_dataset,['diagnostic_dataset'],True,"DIAGNOSTIC DU DATASET
+
+- Nombre de lignes : 6
+- Nombre de colonnes : 4
+- Nombre de doublons : 1
+
+Valeurs manquantes :
+- age : 1
+- salaire : 1
+
+Valeurs négatives :
+- Aucune",,2.03
+Combien de valeurs manquantes contient chaque colonne de ce dataset ?,REUSSI,"{'age': 1, 'salaire': 1}",True,diagnostic_dataset,['diagnostic_dataset'],True,"DIAGNOSTIC DU DATASET
+
+- Nombre de lignes : 6
+- Nombre de colonnes : 4
+- Nombre de doublons : 1
+
+Valeurs manquantes :
+- age : 1
+- salaire : 1
+
+Valeurs négatives :
+- Aucune",,1.7
+Quel est l'âge moyen des employés ?,REUSSI,28.6,True,obtenir_statistiques,['obtenir_statistiques'],True,"ANALYSE STATISTIQUE DU DATASET
+
+age :
+- Nombre de valeurs : 5
+- Moyenne : 28.60
+- Écart-type : 4.16
+- Minimum : 25.00
+- Premier quartile : 25.00
+- Médiane : 28.00
+- Troisième quartile : 30.00
+- Maximum : 35.00
+
+salaire :
+- Nombre de valeurs : 5
+- Moyenne : 1400.00
+- Écart-type : 254.95
+- Minimum : 1200.00
+- Premier quartile : 1200.00
+- Médiane : 1300.00
+- Troisième quartile : 1500.00
+- Maximum : 1800.00",,7.34
+Quel est le salaire moyen des employés ?,REUSSI,1400.0,True,obtenir_statistiques,['obtenir_statistiques'],True,"ANALYSE STATISTIQUE DU DATASET
+
+age :
+- Nombre de valeurs : 5
+- Moyenne : 28.60
+- Écart-type : 4.16
+- Minimum : 25.00
+- Premier quartile : 25.00
+- Médiane : 28.00
+- Troisième quartile : 30.00
+- Maximum : 35.00
+
+salaire :
+- Nombre de valeurs : 5
+- Moyenne : 1400.00
+- Écart-type : 254.95
+- Minimum : 1200.00
+- Premier quartile : 1200.00
+- Médiane : 1300.00
+- Troisième quartile : 1500.00
+- Maximum : 1800.00",,8.57
+Combien d'employés ont un salaire supérieur à 3000 ?,REUSSI,0,True,executer_requete_sql,['executer_requete_sql'],True,Il n'y a aucun employé avec un salaire supérieur à 3000.,,10.98
